@@ -1,4 +1,4 @@
-**Title:** Retail transaction analysis and data optimization
+# Title: Retail transaction analysis and data optimization
 
 **Dataset Overview:**
 This dataset contains transactional records from a UK-based non-store online retail company between 01/12/2010 and 09/12/2011. The company sells unique, all-occasion gifts to customers and wholesalers.
@@ -7,7 +7,7 @@ Key characteristics:
 **Features:** 8
 **Nature:** Multivariate, Sequential, Time-Series
 
-**Overview**
+# Overview
 This project focuses on the comprehensive cleaning and exploratory analysis of a large-scale online retail dataset. The primary goal was to transform raw, noisy transactional data into a high-quality dataset suitable for business intelligence reporting and advanced analytics.
 
 **Dataset Description**
@@ -29,7 +29,7 @@ The original dataset consists of 541,909 entries with 8 key attributes:
 
 **Country:** Customer's country of residence.
 
-**Key Project Stages**
+# Key Project Stages
 **1. Data Cleaning & Preprocessing**
 **A significant portion of the project involved rigorous data cleaning to ensure accuracy:**
 
@@ -37,7 +37,7 @@ The original dataset consists of 541,909 entries with 8 key attributes:
 
 **Duplicate Removal:** Detected and removed 5,225 duplicate records to prevent data inflation.
 
-**Filtering Transactions:**
+# Filtering Transactions:
 
 Identified 8,872 cancelled transactions (marked with 'C' in the InvoiceNo).
 
@@ -52,7 +52,7 @@ After cleaning, the final dataset contained 392,732 valid transactions. Key find
 
 **Customer Base:** Covers 1,589 unique customers across 28 different countries.
 
-Technical Stack
+# Technical Stack
 **Language:** Python
 
 **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, pairplot, Boxplot
@@ -64,7 +64,7 @@ Technical Stack
 2. Ensure the raw dataset is accessible in the specified directory.
 3. Run the cells to generate the `Final_Cleaned_Dataset.xlsx` file.
 
-**Project Impact**
+# Project Impact
 The resulting Final_Cleaned_Dataset.xlsx provides a clean, validated foundation for:
 
 Building automated sales reports.
